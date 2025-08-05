@@ -1,0 +1,47 @@
+{% extends 'template_master.html' %}
+{% load static %}
+{% block slider %}
+{% endblock %}
+
+
+
+{% block content %}
+<div id="tooplate_main_top"></div>        
+<div id="tooplate_main">
+    <div class="col_w900">
+
+        <div class="cleaner"></div>
+    </div>
+
+     <div class="col_w900 col_w900_last">
+    <div class="col_w580 float_l">
+        <span style="font-size: 18px;">Course List</span>
+        <table border="1">
+            <tr>
+                <th>Course Id</th>
+                <th>Course Name</th>
+                <th>Duration</th>
+                <th>Fees</th>
+                <th>Course Detail</th>
+            </tr>
+            {% for row in res  %}
+            <tr>
+                <td>{{ row.courseid }}</td>
+                <td>{{ row.coursename }}</td>
+                <td>{{ row.duration }}</td>
+                <td>{{ row.fees }}</td>
+                <td>{{ row.coursedetail }}</td>
+
+            </tr>
+            {% endfor %}
+        </table>
+
+
+
+    <div class="cleaner"></div>
+       </div>
+        
+        </div>
+    <div class="cleaner"></div>
+</div> <!-- end of main -->
+{% endblock %}
